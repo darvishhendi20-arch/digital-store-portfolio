@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دیجیتال استور | فروشگاه محصولات دیجیتال</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Tahoma,Arial,sans-serif;
+ background:#f5f6fa;
+ color:#202638;
+}
+header{
+ background:#fff;
+ padding:18px 5%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:15px;
+ box-shadow:0 2px 12px #0000000c;
+}
+.logo{font-size:23px;font-weight:bold;color:#3159d9}
+.search{padding:12px;border:1px solid #ddd;border-radius:10px;flex:1;max-width:400px}
+.cart{background:#3159d9;color:white;padding:12px 20px;border-radius:10px}
+nav{
+ display:flex;gap:25px;padding:17px 5%;
+ background:white;flex-wrap:wrap;
+}
+nav a{text-decoration:none;color:#555}
+.hero{
+ margin:25px auto;width:90%;
+ padding:45px 30px;border-radius:18px;
+ background:linear-gradient(120deg,#172e71,#4269e7);
+ color:white;
+}
+.hero h1{font-size:30px}
+.hero p{line-height:2;color:#e3e9ff}
+.btn{
+ display:inline-block;background:white;color:#3159d9;
+ padding:12px 25px;border-radius:9px;
+ text-decoration:none;font-weight:bold;
+}
+.container{width:90%;margin:35px auto}
+.products{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:20px;
+}
+.card{
+ background:white;border-radius:15px;
+ padding:18px;text-align:center;
+ box-shadow:0 3px 15px #00000008;
+}
+.product-icon{
+ height:145px;display:grid;place-items:center;
+ background:#f1f3fa;border-radius:12px;
+ font-size:65px;
+}
+.card h3{font-size:16px;line-height:2}
+.price{color:#3159d9;font-weight:bold}
+.card button{
+ border:0;background:#3159d9;color:white;
+ padding:12px;border-radius:9px;width:100%;
+ margin-top:12px;font-size:14px;
+}
+footer{
+ background:#18213b;color:white;
+ text-align:center;padding:35px;
+ margin-top:50px;line-height:2;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">DIGITAL STORE</div>
+<input class="search" placeholder="جستجوی محصولات دیجیتال...">
+<div class="cart">🛒 سبد خرید: <span id="count">۰</span></div>
+</header>
+
+<nav>
+<a href="#">صفحه اصلی</a>
+<a href="#products">موبایل</a>
+<a href="#products">لپ‌تاپ</a>
+<a href="#products">لوازم جانبی</a>
+<a href="#products">گجت هوشمند</a>
+</nav>
+
+<section class="hero">
+<h1>دنیای دیجیتال، انتخاب هوشمند</h1>
+<p>جدیدترین محصولات دیجیتال را با تجربه‌ای متفاوت کشف کنید.</p>
+<a href="#products" class="btn">مشاهده محصولات</a>
+</section>
+
+<main class="container" id="products">
+<h2>محصولات پرفروش</h2>
+<div class="products">
+
+<div class="card">
+<div class="product-icon">📱</div>
+<h3>گوشی هوشمند</h3>
+<p>جدیدترین گوشی‌های بازار</p>
+<div class="price">قیمت: به‌زودی</div>
+<button onclick="addCart()">افزودن به سبد خرید</button>
+</div>
+
+<div class="card">
+<div class="product-icon">💻</div>
+<h3>لپ‌تاپ</h3>
+<p>مناسب کار و سرگرمی</p>
+<div class="price">قیمت: به‌زودی</div>
+<button onclick="addCart()">افزودن به سبد خرید</button>
+</div>
+
+<div class="card">
+<div class="product-icon">🎧</div>
+<h3>هدفون و هندزفری</h3>
+<p>تجربه صدای باکیفیت</p>
+<div class="price">قیمت: به‌زودی</div>
+<button onclick="addCart()">افزودن به سبد خرید</button>
+</div>
+
+<div class="card">
+<div class="product-icon">⌚</div>
+<h3>ساعت هوشمند</h3>
+<p>تکنولوژی در کنار شما</p>
+<div class="price">قیمت: به‌زودی</div>
+<button onclick="addCart()">افزودن به سبد خرید</button>
+</div>
+
+</div>
+</main>
+
+<footer>
+<h3>DIGITAL STORE</h3>
+<p>فروشگاه تخصصی محصولات دیجیتال</p>
+<p>تمامی حقوق محفوظ است.</p>
+</footer>
+
+<script>
+let count=0;
+function addCart(){
+ count++;
+ document.getElementById('count').innerText=
+ new Intl.NumberFormat('fa-IR').format(count);
+}
+</script>
+
+</body>
+</html>
